@@ -1,0 +1,31 @@
+{
+  "version": "1.1.0",
+  "notes": "新增自动更新：启动时自动检查，托盘菜单可手动检查和回滚上一版。",
+  "files": [
+    {
+      "path": "main.js",
+      "url": "https://raw.githubusercontent.com/zbw080226-png/muse-desktop/main/app/main.js",
+      "sha256": "e47f9bb4a9cdb3863fbbb9092679852f0aef3ff6828ec15c94b6311ddbed5710"
+    },
+    {
+      "path": "preload.js",
+      "url": "https://raw.githubusercontent.com/zbw080226-png/muse-desktop/main/app/preload.js",
+      "sha256": "e84e6e0f0f78eb0add4622f127e753b5c686dd649a258cdb4b23cf34e08f5e73"
+    },
+    {
+      "path": "titlebar.html",
+      "url": "https://raw.githubusercontent.com/zbw080226-png/muse-desktop/main/app/titlebar.html",
+      "sha256": "f04c207db1798e07f0bebabdcad42eab16ee46bb6ef57e559326436ad57d2e71"
+    },
+    {
+      "path": "updater.js",
+      "url": "https://raw.githubusercontent.com/zbw080226-png/muse-desktop/main/app/updater.js",
+      "sha256": "806c4762d2e3ee3b0e5ccac0e77248defe309d9186e6e731d051f02612864e69"
+    },
+    {
+      "path": "package.json",
+      "url": "https://raw.githubusercontent.com/zbw080226-png/muse-desktop/main/app/package.json",
+      "sha256": "a68316faae8359ee0c4900e1c6f0cb10dd47d9eb39fe9ba77acea0d64f6c1979"
+    }
+  ]
+}
